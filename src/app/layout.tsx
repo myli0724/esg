@@ -2,6 +2,8 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { Providers } from "@/components/providers";
 
+const basePath = "/esg";
+
 export const metadata: Metadata = {
   title: "HSBC ESG Intelligent Sustainability Supply Chain Platform",
   description:
@@ -14,7 +16,7 @@ export const metadata: Metadata = {
     description: "AI + ESG + FinTech + Logistics — unified.",
     type: "website"
   },
-  icons: { icon: "/favicon.svg" }
+  icons: { icon: `${basePath}/favicon.svg` }
 };
 
 export const viewport: Viewport = {
